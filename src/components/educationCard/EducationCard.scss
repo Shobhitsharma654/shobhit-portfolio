@@ -1,0 +1,120 @@
+@import "../../_globalColor";
+
+.education-card {
+  position: relative;
+  background: rgba(15, 20, 25, 0.85);
+  border: 1px solid var(--edu-accent, #10b981);
+  border-radius: 8px;
+  padding: 28px;
+  font-family: "JetBrains Mono", "Fira Code", "Courier New", monospace;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.35);
+}
+
+.edu-index {
+  display: inline-block;
+  color: var(--edu-accent, #10b981);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.edu-school-name {
+  margin: 0 0 12px 0;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.4;
+
+  .edu-bracket {
+    color: var(--edu-accent, #10b981);
+  }
+}
+
+.edu-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+  color: #9ca3af;
+  font-size: 0.82rem;
+}
+
+.edu-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.edu-meta-icon {
+  color: var(--edu-accent, #10b981);
+  font-size: 0.9rem;
+}
+
+.edu-degree-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 22px;
+}
+
+.edu-degree-line {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.7;
+
+  & + .edu-degree-line {
+    margin-top: 4px;
+  }
+
+  .edu-label {
+    color: var(--edu-accent, #10b981);
+    font-weight: 600;
+  }
+
+  .edu-value {
+    color: #e5e7eb;
+  }
+}
+
+.edu-highlights-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9ca3af;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  margin-bottom: 12px;
+
+  .edu-highlights-icon {
+    color: var(--edu-accent, #10b981);
+    font-size: 0.95rem;
+  }
+}
+
+.edu-highlights-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    position: relative;
+    padding-left: 16px;
+    color: #d1d5db;
+    font-size: 0.84rem;
+    line-height: 1.65;
+    margin-bottom: 10px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    &::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      color: var(--edu-accent, #10b981);
+    }
+  }
+}

@@ -1,0 +1,132 @@
+@import "../../_globalColor";
+
+.about-me-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 10px;
+  font-family: "JetBrains Mono", "Fira Code", "Courier New", monospace;
+}
+
+.about-me-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 50px;
+  letter-spacing: 0.5px;
+
+  .heading-bracket {
+    color: #10b981;
+  }
+}
+
+.about-me-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.about-me-left {
+  flex: 1.15;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-me-illustration {
+  width: 100%;
+  max-width: 440px;
+  margin-bottom: 24px;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+.about-me-bio-card {
+  width: 100%;
+  background: rgba(15, 20, 25, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 3px solid #10b981;
+  border-radius: 6px;
+  padding: 20px 24px;
+}
+
+.about-me-bio-text {
+  margin: 0;
+  color: #d1d5db;
+  font-size: 0.95rem;
+  line-height: 1.75;
+
+  .bio-comment {
+    color: #10b981;
+    font-weight: 600;
+  }
+}
+
+.about-me-right {
+  flex: 0.85;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 38px;
+  padding-top: 10px;
+}
+
+.about-stat-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.about-stat-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.about-stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #10b981;
+  line-height: 1;
+}
+
+.about-stat-label {
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  color: #d1d5db;
+  text-transform: uppercase;
+}
+
+.about-stat-icon {
+  font-size: 1.45rem;
+  color: #10b981;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .about-me-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .about-me-right {
+    width: 100%;
+    padding-top: 0;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-me-heading {
+    font-size: 2rem;
+  }
+}

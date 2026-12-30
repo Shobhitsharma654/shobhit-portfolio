@@ -1,0 +1,54 @@
+@import "../../_globalColor";
+
+.achievement-main-div {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 10px;
+  font-family: "JetBrains Mono", "Fira Code", "Courier New", monospace;
+}
+
+.achievement-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.achievement-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 14px 0;
+  letter-spacing: 0.5px;
+
+  .heading-bracket {
+    color: #10b981;
+  }
+}
+
+.achievement-subtitle {
+  color: #9ca3af;
+  font-size: 0.92rem;
+  margin: 0;
+
+  .subtitle-comment {
+    color: #10b981;
+    font-weight: 600;
+  }
+}
+
+.achievement-cards-div {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px 48px;
+}
+
+@media (max-width: 850px) {
+  .achievement-cards-div {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .achievement-heading {
+    font-size: 2rem;
+  }
+}

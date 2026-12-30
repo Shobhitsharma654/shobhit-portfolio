@@ -1,0 +1,86 @@
+@import "../../_globalColor";
+
+.social-media-div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+  margin-bottom: 16px;
+}
+
+.social-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 82px;
+  height: 74px;
+  background-color: #12161f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 8px 4px;
+
+  .social-icon {
+    font-size: 1.35rem;
+    color: #ffffff;
+    margin-bottom: 6px;
+    transition: color 0.2s ease;
+  }
+
+  .social-img-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    margin-bottom: 6px;
+    filter: brightness(1.2);
+  }
+
+  .social-label {
+    font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: #8b949e;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+  }
+
+  &:hover {
+    border-color: #00ff66;
+    background-color: #161c28;
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px rgba(0, 255, 102, 0.22);
+
+    .social-icon {
+      color: #00ff66;
+    }
+
+    .social-label {
+      color: #00ff66;
+    }
+  }
+}
+
+/* Media Query */
+@media (max-width: 768px) {
+  .social-card {
+    width: 72px;
+    height: 68px;
+    
+    .social-icon {
+      font-size: 1.2rem;
+      margin-bottom: 4px;
+    }
+    .social-img-icon {
+      width: 20px;
+      height: 20px;
+      margin-bottom: 4px;
+    }
+    .social-label {
+      font-size: 0.6rem;
+    }
+  }
+}

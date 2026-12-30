@@ -1,0 +1,51 @@
+@import "../../_globalColor";
+
+.education-section {
+  width: 90%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 50px 10px;
+  font-family: "JetBrains Mono", "Fira Code", "Courier New", monospace;
+}
+
+.education-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 14px 0;
+  letter-spacing: 0.5px;
+
+  .heading-bracket {
+    color: #10b981;
+  }
+}
+
+.education-subtitle {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.92rem;
+  margin: 0 0 42px 0;
+
+  .subtitle-comment {
+    color: #10b981;
+    font-weight: 600;
+  }
+}
+
+.education-card-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .education-card-container {
+    grid-template-columns: 1fr;
+  }
+
+  .education-heading {
+    font-size: 2rem;
+  }
+}

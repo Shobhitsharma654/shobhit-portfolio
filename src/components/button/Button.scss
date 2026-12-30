@@ -1,0 +1,78 @@
+@import "../../_globalColor";
+
+.button-container {
+  display: inline-block;
+}
+
+.main-button {
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+  font-weight: 600;
+  width: max-content;
+  padding: 10px 20px;
+  margin-right: 12px;
+  text-transform: uppercase;
+  border-radius: 4px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+
+  &.solid-btn {
+    background-color: #00ff66 !important;
+    border: 1px solid #00ff66 !important;
+    color: #000000 !important;
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.2);
+
+    &:hover {
+      background-color: #00e55c !important;
+      color: #000000 !important;
+      box-shadow: 0 0 16px rgba(0, 255, 102, 0.45);
+      transform: translateY(-2px);
+    }
+  }
+
+  &.outline-btn {
+    background-color: transparent !important;
+    border: 1px solid #00ff66 !important;
+    color: #00ff66 !important;
+    box-shadow: 0 0 6px rgba(0, 255, 102, 0.1);
+
+    &:hover {
+      background-color: rgba(0, 255, 102, 0.1) !important;
+      color: #00ff66 !important;
+      box-shadow: 0 0 14px rgba(0, 255, 102, 0.3);
+      transform: translateY(-2px);
+    }
+  }
+}
+
+.project-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+.project-button > .main-button {
+  margin-right: 0 !important;
+}
+
+/* Media Query */
+@media (max-width: 768px) {
+  .main-button {
+    font-size: 0.8rem;
+    padding: 8px 16px;
+    margin-right: 8px;
+  }
+}
+@media (max-width: 320px) {
+  .main-button {
+    font-size: 0.72rem;
+  }
+}

@@ -1,0 +1,45 @@
+@import "../../_globalColor";
+
+.project-title {
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #ffffff !important;
+  line-height: normal;
+
+  &::before {
+    content: "< ";
+    color: #00ff66;
+  }
+  &::after {
+    content: " />";
+    color: #00ff66;
+  }
+}
+
+.startup-project-text img {
+  max-width: 100%;
+  height: auto;
+}
+
+.repo-cards-div-main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.2rem;
+}
+
+/* Media Query */
+@media (max-width: 1380px) {
+  .project-title {
+    font-size: 1.85rem;
+  }
+}
+@media (max-width: 768px) {
+  .project-title {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  .repo-cards-div-main {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+}

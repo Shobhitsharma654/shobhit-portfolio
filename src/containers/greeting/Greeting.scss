@@ -1,0 +1,129 @@
+@import "../../_globalColor";
+
+.greet-main {
+  margin-top: 0;
+  padding-top: 72px;
+  padding-bottom: 12px;
+}
+
+.greeting-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.greeting-text-div {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.greeting-prefix {
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+  color: #00ff66;
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.greeting-title {
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #ffffff !important;
+  margin: 0 0 12px 0;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+}
+
+.greeting-role {
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #00ff66;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  .role-bracket {
+    color: #00ff66;
+  }
+  .role-text {
+    color: #00ff66;
+    text-shadow: 0 0 8px rgba(0, 255, 102, 0.3);
+  }
+  .role-cursor {
+    color: #00ff66;
+    animation: blink 1s infinite;
+  }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.greeting-text-p {
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #94a3b8 !important;
+  max-width: 650px;
+  margin: 0 auto 24px auto;
+}
+
+.button-greeting-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+/* Media Query */
+@media (max-width: 960px) {
+  .greeting-title {
+    font-size: 2.6rem;
+  }
+  .greeting-role {
+    font-size: 1.4rem;
+  }
+  .greeting-text-p {
+    font-size: 0.98rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .greet-main {
+    padding-top: 88px;
+    padding-bottom: 20px;
+  }
+  .greeting-prefix {
+    font-size: 0.98rem;
+  }
+  .greeting-title {
+    font-size: 2rem;
+    word-break: break-word;
+  }
+  .greeting-role {
+    font-size: 1.1rem;
+    flex-wrap: wrap;
+  }
+  .greeting-text-p {
+    font-size: 0.9rem;
+    padding: 0 4px;
+  }
+  .button-greeting-div {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+  }
+}

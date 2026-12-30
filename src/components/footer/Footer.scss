@@ -1,0 +1,16 @@
+@import "../../_globalColor";
+
+.footer-text {
+  text-align: center;
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+  color: #8b949e !important;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.footer-div {
+  margin-top: 4rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 2rem;
+}

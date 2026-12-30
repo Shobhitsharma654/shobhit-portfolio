@@ -1,0 +1,56 @@
+@import "../../_globalColor";
+
+.experience-heading {
+  font-family: 'Fira Code', 'JetBrains Mono', monospace !important;
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #ffffff !important;
+  margin-bottom: 10px;
+
+  &::before {
+    content: "< ";
+    color: #00ff66;
+  }
+  &::after {
+    content: " />";
+    color: #00ff66;
+  }
+}
+
+.experience-container {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 1120px;
+  margin: 1.5rem auto 0 auto;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.experience-container > * {
+  flex: 1;
+}
+
+.experience-cards-div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.2rem;
+  margin-top: 20px;
+}
+
+/* Media Query */
+@media (max-width: 1380px) {
+  .experience-heading {
+    font-size: 1.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-heading {
+    font-size: 1.65rem;
+    text-align: center;
+  }
+  .experience-cards-div {
+    grid-template-columns: 1fr;
+  }
+}
